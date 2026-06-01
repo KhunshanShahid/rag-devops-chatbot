@@ -18,6 +18,7 @@ export default function App() {
 
   return (
     <div>
+      Amazon EC2
       <input value={input} onChange={(e) => setInput(e.target.value)} />
       <button onClick={send}>Send</button>
 
